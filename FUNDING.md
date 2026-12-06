@@ -1,24 +1,7 @@
-# Sponsorship & Funding
+# Funding
 
-Thank you for considering supporting rust-poker! 🙏
+Support this project on [Liberapay](https://liberapay.com/RumenX).
 
-## Ways to Support
+[![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/RumenX/donate)
 
-### GitHub Sponsors
-
-Support the development of rust-poker through GitHub Sponsors:
-
-👉 [Sponsor @RumenDamyanov](https://github.com/sponsors/RumenDamyanov)
-
-### One-Time Donations
-
-If you prefer one-time contributions, you can:
-
-- **Buy Me a Coffee**: [buymeacoffee.com/rumenx](https://buymeacoffee.com/rumenx)
-
-## What Your Support Enables
-
-- Continued development and maintenance
-- New features and improvements
-- Better documentation and examples
-- Cross-language implementations (Go, TypeScript)
+The button opens the donation form and does not prefill an amount. Liberapay accepts three optional query parameters on that URL: `amount`, `currency` (such as `EUR` or `USD`), and `period` (`weekly`, `monthly`, or `yearly`). For example, `https://liberapay.com/RumenX/donate?amount=5&currency=EUR&period=monthly` suggests €5 per month. The donor can still change every value.
